@@ -68,7 +68,7 @@ All exact sympy unless stated. Each script prints one line per check and exits n
 | `check_threeway.py` | T1-T3 | The three-readout relation `det X = (tr X)^2/4 + (1/8) kappa(iX, iX)` in matrix and Clifford form; runs `threeway/A1_check.py`, `A2_check.py`, `A3_clifford.py` |
 | `check_radius.py` | T4-T7 | The relation solved for the radius (T4); rank one, where Born and Killing readouts coincide (T5); conjugation keeps all three readouts (T6); congruence keeps only the determinant, a boost trades trace for Killing form, SU(2) keeps all three (T7). Each in matrix form and in Cl(3,0) without matrices |
 | `check_biquaternion.py` | Q1-Q9 | The same chain in sympy with the three algebras built independently (Hamilton's rules, matrices, blades): each map multiplicative and bijective, and involutions, norm, scalar part, units and grades carried to their partners; 18 checks |
-| `check_entanglement.py` | E1-E9 | Schmidt weights and concurrence of one carrier, in matrix form and in `Cl(3,0)` without matrices; 10 checks |
+| `check_entanglement.py` | E1-E10 | Schmidt weights and concurrence of one carrier, in matrix form and in `Cl(3,0)` without matrices; the concurrence through the Bloch ball (E10); 11 checks |
 | `check_editions_isomorphic.py` | structure | Not mathematics: checks that the two `.tex` editions have the same sequence of blocks and the same tag after each. Takes the two `.tex` paths as arguments |
 
 ```
