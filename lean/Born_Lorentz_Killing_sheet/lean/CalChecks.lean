@@ -14,3 +14,4 @@ import CalChecks.Biquaternion
 import CalChecks.Naturality
 import CalChecks.SchrodingerEdge
 import CalChecks.Entanglement
+import CalChecks.AharonovBohm
